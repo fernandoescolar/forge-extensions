@@ -1,4 +1,27 @@
 {
   "version": 1,
-  "extensions": []
+  "extensions": [
+    {
+      "versions": [
+        {
+          "version": "0.1.0",
+          "engine": "^0.2.0",
+          "published": "2026-12-09",
+          "packages": [
+            {
+              "url": "https://github.com/fernandoescolar/forge/releases/download/ext-containers-v0.1.0/containers-0.1.0.forgeext",
+              "sha256": "8a911cad7de909466b48fd6437bee27704295a0050ae4b311fd847226fd98bd9",
+              "size": 9942
+            }
+          ]
+        }
+      ],
+      "id": "containers",
+      "displayName": "Containers",
+      "description": "Docker containers and images, grouped by Compose project: start, stop, restart and remove them, follow their logs and open a shell in a terminal. Agents can list them, read their logs and, when you approve, restart them or bring a Compose project up",
+      "author": "Fernando Escolar",
+      "repository": "https://github.com/fernandoescolar/forge",
+      "readme": "https://raw.githubusercontent.com/fernandoescolar/forge/ext-containers-v0.1.0/extensions/containers/README.md"
+    }
+  ]
 }
