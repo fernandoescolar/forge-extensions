@@ -22,6 +22,35 @@
       "author": "Fernando Escolar",
       "repository": "https://github.com/fernandoescolar/forge",
       "readme": "https://raw.githubusercontent.com/fernandoescolar/forge/ext-containers-v0.1.0/extensions/containers/README.md"
+    },
+    {
+      "id": "db-explorer",
+      "displayName": "Database Explorer",
+      "description": "Browse SQL Server, PostgreSQL, MySQL/MariaDB, SQLite, MongoDB and Redis databases: tables, views, rows you can edit, your own queries, MongoDB collections and documents, and Redis keys of every type with a console",
+      "author": "Fernando Escolar",
+      "repository": "https://github.com/fernandoescolar/forge",
+      "readme": "https://raw.githubusercontent.com/fernandoescolar/forge/ext-db-explorer-v0.1.0/extensions/db-explorer/README.md",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "engine": "^0.2.0",
+          "published": "2026-12-09",
+          "packages": [
+            {
+              "platforms": [
+                "darwin-arm64",
+                "darwin-x64",
+                "linux-arm64",
+                "linux-x64",
+                "win32-x64"
+              ],
+              "url": "https://github.com/fernandoescolar/forge/releases/download/ext-db-explorer-v0.1.0/db-explorer-0.1.0.forgeext",
+              "sha256": "6b30582972f97221b20addcb1d000dcbeb0f75367172823a4d19380a16754bb8",
+              "size": 36225141
+            }
+          ]
+        }
+      ]
     }
   ]
 }
